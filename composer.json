@@ -1,11 +1,13 @@
 {
-    "name": "bdlangton/php",
-    "description": "Miscellaneous PHP classes",
-    "version": "1.0.1",
-    "autoload": {
-        "psr-4": {"Bdlangton\\Php\\": "src"}
-    },
-    "require": {
-        "symplify/easy-coding-standard": "^11.0"
+  "name": "bdlangton/php",
+  "description": "Miscellaneous PHP classes",
+  "version": "1.0.1",
+  "autoload": {
+    "psr-4": {
+      "Bdlangton\\Php\\": "src"
     }
+  },
+  "require": {
+    "symplify/easy-coding-standard": "^13.0"
+  }
 }
